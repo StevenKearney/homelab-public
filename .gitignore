@@ -1,0 +1,22 @@
+# Secrets, keys, creds
+secrets/
+*/secrets/
+/mnt/user/secrets/
+*.key
+*.crt
+*.pem
+
+# Env files
+.env
+.env.*
+*.override.env
+
+# Logs and stuff
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+#Overrides
+#allow example env files that are sanitized
+!.env.example
